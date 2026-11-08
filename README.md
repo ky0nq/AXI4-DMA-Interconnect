@@ -1,4 +1,4 @@
-# AXI4 DMA IP
+# AXI4 DMA Interconnect Design
 
 AXI4 Full Burst Transaction으로 메모리 간 데이터를 옮기는 **DMA Controller**와, CPU · DMA 2개 Master가 ROM · RAM을 공유하는 **AXI4 Interconnect**를 Verilog로 설계한 프로젝트입니다.
 
